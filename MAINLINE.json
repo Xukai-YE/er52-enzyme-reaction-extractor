@@ -1,0 +1,9 @@
+{
+  "adapter_sha256": "8ae821b57f2ff09c2b1b3ceac6c25c64c3b868d61457e793e4ef2642c6dcba4b",
+  "baseline": "ER52.1a",
+  "focus": "Source-indexed review, source-linked ledger and no automatic release",
+  "freeze_sha256": "65d293e8664cbdb062e192905e810a9ecbf9da20d2703f63ea1deb0857a5724f",
+  "mode": "Offline source preparation and supplied-answer assembly",
+  "offline": "ER52.1c",
+  "version": "ER52.1c+review.4"
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env*
+runs/
+private/
+*.log
+*.pem
+*.key
+*.pdf
+*.xlsx
+*.tsv
+*.sqlite*
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "base": "8ae821b57f2ff09c2b1b3ceac6c25c64c3b868d61457e793e4ef2642c6dcba4b",
+  "code": {
+    "carry.py": "c950e31028a3e34d6e5f90b7a5bbfd27d0e4ef7e3ed3d24ed1b617df260d818f",
+    "claims.py": "0ec834e8152c36ebf3b1aff7c2112318f8bec2cdee501e6c1ba1ebfd3193df84",
+    "continuity.py": "8e947343dae9fe907d3b6dca50520e04f738b59ceb8a4d56d8cd85a10dd917aa",
+    "focus.py": "8abe3eeebdf060c6eca8e81dcb27e0574fedee99b52cc930207b7be666226585",
+    "policy.py": "342a8c344e66e714bfb43d0d5e5470ff2248d300ec265c2b0b545c938018c5e7",
+    "profile_er52.py": "e7d7834480f8b82ba3146ea41dd30ade8d56b619f793432b3c68482fcb5916db",
+    "visuals.py": "55c3881f7dbb12581e79f218fab6cf7ea78c444030a723118079b4a8e13a14d7"
+  },
+  "reader": "65d293e8664cbdb062e192905e810a9ecbf9da20d2703f63ea1deb0857a5724f",
+  "version": "ER52.1c+review.4"
+}
